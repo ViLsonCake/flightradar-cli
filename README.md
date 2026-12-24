@@ -24,9 +24,9 @@ Requires Python 3.10+. Install with [pipx](https://pipx.pypa.io) (`brew install 
 so `fli` works from any folder:
 
 ```sh
-pipx install git+https://github.com/<you>/flights-cli
+pipx install git+https://github.com/ViLsonCake/flightradar-cli
 # or, for people who use uv:
-uv tool install git+https://github.com/<you>/flights-cli
+uv tool install git+https://github.com/ViLsonCake/flightradar-cli
 ```
 
 Update with `pipx upgrade fli` (or `uv tool upgrade fli`). For tab completion in your shell, run
