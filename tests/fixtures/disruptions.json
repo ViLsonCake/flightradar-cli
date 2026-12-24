@@ -1,0 +1,353 @@
+{
+ "success": true,
+ "meta": {},
+ "data": {
+  "rank": [
+   {
+    "airport": {
+     "code": {
+      "iata": "SRQ",
+      "icao": "KSRQ"
+     },
+     "name": "Sarasota Bradenton International Airport",
+     "city": "Sarasota",
+     "latitude": 27.394335,
+     "longitude": -82.553741,
+     "country": {
+      "name": "UNITED STATES",
+      "alpha2": "US",
+      "alpha3": "USA"
+     },
+     "continent": 6,
+     "timezone": {
+      "name": "America/New_York",
+      "offset": -18000,
+      "offsetHours": "-5:00",
+      "abbr": "EST",
+      "abbrName": "Eastern Standard Time",
+      "isDst": false
+     },
+     "weather": {
+      "temp": {
+       "celsius": 25,
+       "fahrenheit": 77
+      },
+      "wind": {
+       "direction": {
+        "degree": 170,
+        "text": "From south"
+       },
+       "speed": {
+        "kmh": 32,
+        "kts": 17,
+        "mph": 20,
+        "text": "Strong"
+       }
+      },
+      "sky": {
+       "condition": {
+        "text": "Clear"
+       }
+      }
+     }
+    },
+    "arrivals": {
+     "live": {
+      "index": 5,
+      "averageDelayMin": 88,
+      "ontime": 4,
+      "delayed": 11,
+      "delayedPercentage": 0.73,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "static"
+     },
+     "yesterday": {
+      "total": 121,
+      "delayed": 25,
+      "delayedPercentage": 0.21,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     },
+     "today": {
+      "total": 115,
+      "delayed": 43,
+      "delayedPercentage": 0.37,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     },
+     "tomorrow": {
+      "total": 74,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     }
+    },
+    "departures": {
+     "live": {
+      "index": 5,
+      "averageDelayMin": 75,
+      "ontime": 3,
+      "delayed": 9,
+      "delayedPercentage": 0.75,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "static"
+     },
+     "yesterday": {
+      "total": 125,
+      "delayed": 58,
+      "delayedPercentage": 0.46,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     },
+     "today": {
+      "total": 128,
+      "delayed": 65,
+      "delayedPercentage": 0.51,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     },
+     "tomorrow": {
+      "total": 75,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     }
+    }
+   },
+   {
+    "airport": {
+     "code": {
+      "iata": "RSW",
+      "icao": "KRSW"
+     },
+     "name": "Southwest Florida International Airport",
+     "city": "Fort Myers",
+     "latitude": 26.53616,
+     "longitude": -81.755096,
+     "country": {
+      "name": "UNITED STATES",
+      "alpha2": "US",
+      "alpha3": "USA"
+     },
+     "continent": 6,
+     "timezone": {
+      "name": "America/New_York",
+      "offset": -18000,
+      "offsetHours": "-5:00",
+      "abbr": "EST",
+      "abbrName": "Eastern Standard Time",
+      "isDst": false
+     },
+     "weather": {
+      "temp": {
+       "celsius": 26,
+       "fahrenheit": 79
+      },
+      "wind": {
+       "direction": {
+        "degree": 180,
+        "text": "From south"
+       },
+       "speed": {
+        "kmh": 18,
+        "kts": 10,
+        "mph": 11,
+        "text": "Mod"
+       }
+      },
+      "sky": {
+       "condition": {
+        "text": "Clear"
+       }
+      }
+     }
+    },
+    "arrivals": {
+     "live": {
+      "index": 4,
+      "averageDelayMin": 48,
+      "ontime": 6,
+      "delayed": 13,
+      "delayedPercentage": 0.68,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "up"
+     },
+     "yesterday": {
+      "total": 197,
+      "delayed": 44,
+      "delayedPercentage": 0.22,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     },
+     "today": {
+      "total": 204,
+      "delayed": 45,
+      "delayedPercentage": 0.22,
+      "cancelled": 3,
+      "cancelledPercentage": 0.01
+     },
+     "tomorrow": {
+      "total": 148,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     }
+    },
+    "departures": {
+     "live": {
+      "index": 3.3,
+      "averageDelayMin": 40,
+      "ontime": 4,
+      "delayed": 13,
+      "delayedPercentage": 0.76,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "down"
+     },
+     "yesterday": {
+      "total": 195,
+      "delayed": 80,
+      "delayedPercentage": 0.41,
+      "cancelled": 3,
+      "cancelledPercentage": 0.02
+     },
+     "today": {
+      "total": 192,
+      "delayed": 82,
+      "delayedPercentage": 0.43,
+      "cancelled": 5,
+      "cancelledPercentage": 0.03
+     },
+     "tomorrow": {
+      "total": 142,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     }
+    }
+   },
+   {
+    "airport": {
+     "code": {
+      "iata": "BGY",
+      "icao": "LIME"
+     },
+     "name": "Milan Bergamo Orio al Serio International Airport",
+     "city": "Milan",
+     "latitude": 45.668304,
+     "longitude": 9.704209,
+     "country": {
+      "name": "ITALY",
+      "alpha2": "IT",
+      "alpha3": "ITA"
+     },
+     "continent": 5,
+     "timezone": {
+      "name": "Europe/Rome",
+      "offset": 3600,
+      "offsetHours": "1:00",
+      "abbr": "CET",
+      "abbrName": "Central European Time",
+      "isDst": false
+     },
+     "weather": {
+      "temp": {
+       "celsius": 2,
+       "fahrenheit": 36
+      },
+      "wind": {
+       "direction": {
+        "degree": -1,
+        "text": "Variable"
+       },
+       "speed": {
+        "kmh": 4,
+        "kts": 2,
+        "mph": 2,
+        "text": "Calm"
+       }
+      },
+      "sky": {
+       "condition": {
+        "text": "Fog"
+       }
+      }
+     }
+    },
+    "arrivals": {
+     "live": {
+      "index": 2.3,
+      "averageDelayMin": 28,
+      "ontime": 4,
+      "delayed": 11,
+      "delayedPercentage": 0.73,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "static"
+     },
+     "yesterday": {
+      "total": 151,
+      "delayed": 41,
+      "delayedPercentage": 0.27,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     },
+     "today": {
+      "total": 118,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     },
+     "tomorrow": {
+      "total": 32,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     }
+    },
+    "departures": {
+     "live": {
+      "index": 4.7,
+      "averageDelayMin": 56,
+      "ontime": 0,
+      "delayed": 9,
+      "delayedPercentage": 1,
+      "cancelled": 0,
+      "cancelledPercentage": 0,
+      "trend": "down"
+     },
+     "yesterday": {
+      "total": 154,
+      "delayed": 100,
+      "delayedPercentage": 0.65,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     },
+     "today": {
+      "total": 110,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 1,
+      "cancelledPercentage": 0.01
+     },
+     "tomorrow": {
+      "total": 32,
+      "delayed": 0,
+      "delayedPercentage": 0,
+      "cancelled": 0,
+      "cancelledPercentage": 0
+     }
+    }
+   }
+  ]
+ }
+}

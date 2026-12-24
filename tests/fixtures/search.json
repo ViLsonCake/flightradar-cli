@@ -1,0 +1,108 @@
+{
+ "airport": [],
+ "operator": [
+  {
+   "id": "BAW",
+   "label": "British Airways (BAW / BA)",
+   "detail": {
+    "operator_id": 5,
+    "iata": "BA",
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png"
+   },
+   "type": "operator",
+   "match": "icao",
+   "name": "British Airways"
+  }
+ ],
+ "live": [
+  {
+   "id": "431b05fe",
+   "label": "BA11 / BAW11 / A388 (G-XLEA)",
+   "detail": {
+    "lat": 42,
+    "lon": 43.3,
+    "schd_from": "LHR",
+    "schd_to": "SIN",
+    "ac_type": "A388",
+    "route": "London (LHR) ⟶ Singapore (SIN)",
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png",
+    "reg": "G-XLEA",
+    "callsign": "BAW11",
+    "flight": "BA11",
+    "operator": "BAW",
+    "operator_id": 5
+   },
+   "type": "live",
+   "match": "begins"
+  },
+  {
+   "id": "431a8761",
+   "label": "BA12 / BAW12 / A388 (G-XLEJ)",
+   "detail": {
+    "lat": 38.2,
+    "lon": 58.6,
+    "schd_from": "SIN",
+    "schd_to": "LHR",
+    "ac_type": "A388",
+    "route": "Singapore (SIN) ⟶ London (LHR)",
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png",
+    "reg": "G-XLEJ",
+    "callsign": "BAW12",
+    "flight": "BA12",
+    "operator": "BAW",
+    "operator_id": 5
+   },
+   "type": "live",
+   "match": "begins"
+  },
+  {
+   "id": "431b5e17",
+   "label": "BA15 / BAW15 / B77W (G-STBO)",
+   "detail": {
+    "lat": 47.4,
+    "lon": 16.4,
+    "schd_from": "LHR",
+    "schd_to": "SIN",
+    "ac_type": "B77W",
+    "route": "London (LHR) ⟶ Singapore (SIN)",
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png",
+    "reg": "G-STBO",
+    "callsign": "BAW15",
+    "flight": "BA15",
+    "operator": "BAW",
+    "operator_id": 5
+   },
+   "type": "live",
+   "match": "begins"
+  }
+ ],
+ "schedule": [
+  {
+   "id": "BA11",
+   "label": "BA11 / BAW11",
+   "detail": {
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png",
+    "callsign": "BAW11",
+    "flight": "BA11",
+    "operator": "BAW",
+    "operator_id": 5
+   },
+   "type": "schedule",
+   "match": "begins"
+  },
+  {
+   "id": "BA12",
+   "label": "BA12 / BAW12",
+   "detail": {
+    "logo": "https://cdn.flightradar24.com/assets/airlines/logotypes/5.png",
+    "callsign": "BAW12",
+    "flight": "BA12",
+    "operator": "BAW",
+    "operator_id": 5
+   },
+   "type": "schedule",
+   "match": "begins"
+  }
+ ],
+ "aircraft": []
+}

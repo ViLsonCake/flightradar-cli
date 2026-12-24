@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fli"
+version = "0.2.0"
+description = "Flightradar24 data in your terminal: live flights, airport boards, weather and more."
+readme = "README.md"
+authors = [{ name = "Tymofii" }]
+requires-python = ">=3.10"
+dependencies = [
+    "FlightRadarAPI>=1.7.1",
+    "typer>=0.15",
+    "rich>=13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+fli = "fli.cli.app:main"
+
+[tool.setuptools.packages.find]
+include = ["fli*"]
+
+[tool.setuptools.package-data]
+fli = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: hits the real Flightradar24 API (deselected by default)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["B008"]  # Typer's Option()/Argument() defaults are the intended style
+
+[tool.ruff.lint.isort]
+known-first-party = ["fli", "conftest"]

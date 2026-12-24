@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "callsign": "ZKIGB",
+   "clicks": 197,
+   "flight": null,
+   "flight_id": "431b8b5b",
+   "from_city": "Christchurch",
+   "from_iata": "CHC",
+   "model": "EC45",
+   "squawk": "1500",
+   "to_city": null,
+   "to_iata": null,
+   "type": "Airbus Helicopters H145"
+  },
+  {
+   "callsign": "NOZ328",
+   "clicks": 197,
+   "flight": "DY328",
+   "flight_id": "431b8f08",
+   "from_city": "Oslo",
+   "from_iata": "OSL",
+   "model": "B738",
+   "squawk": "6024",
+   "to_city": "Tromso",
+   "to_iata": "TOS",
+   "type": "Boeing 737-8JP"
+  },
+  {
+   "callsign": "MAS145",
+   "clicks": 196,
+   "flight": "MH145",
+   "flight_id": "431a1d82",
+   "from_city": "Kuala Lumpur",
+   "from_iata": "KUL",
+   "model": "A339",
+   "squawk": "5466",
+   "to_city": "Auckland",
+   "to_iata": "AKL",
+   "type": "Airbus A330-941"
+  }
+ ],
+ "update_time": 1798067190,
+ "version": "0.4.0"
+}

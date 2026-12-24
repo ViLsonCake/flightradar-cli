@@ -1,0 +1,426 @@
+{
+ "identification": {
+  "id": "431999c9",
+  "row": 5910196373,
+  "number": {
+   "default": "CX75",
+   "alternative": null
+  },
+  "callsign": "CPA075"
+ },
+ "status": {
+  "live": true,
+  "text": "Delayed 08:42",
+  "icon": "red",
+  "estimated": null,
+  "ambiguous": false,
+  "generic": {
+   "status": {
+    "text": "delayed",
+    "color": "red",
+    "type": "arrival"
+   },
+   "eventTime": {
+    "utc": 1798072955,
+    "local": 1798101755
+   }
+  }
+ },
+ "level": "limited",
+ "promote": false,
+ "aircraft": {
+  "model": {
+   "code": "B748",
+   "text": "Boeing 747-867F"
+  },
+  "countryId": 99,
+  "registration": "B-LJJ",
+  "age": null,
+  "msn": null,
+  "images": {},
+  "hex": "780a3f"
+ },
+ "airline": {
+  "name": "Cathay Cargo",
+  "short": "Cathay Pacific",
+  "code": {
+   "iata": "CX",
+   "icao": "CPA"
+  },
+  "url": "cathay-pacific-cpa"
+ },
+ "owner": null,
+ "airspace": null,
+ "airport": {
+  "origin": {
+   "name": "Toronto Pearson International Airport",
+   "code": {
+    "iata": "YYZ",
+    "icao": "CYYZ"
+   },
+   "position": {
+    "latitude": 43.680634,
+    "longitude": -79.627007,
+    "altitude": 569,
+    "country": {
+     "id": 40,
+     "name": "Canada",
+     "code": "CA",
+     "codeLong": "CAN"
+    },
+    "region": {
+     "city": "Toronto"
+    }
+   },
+   "timezone": {
+    "name": "America/Toronto",
+    "offset": -18000,
+    "offsetHours": "-5:00",
+    "abbr": "EST",
+    "abbrName": "Eastern Standard Time",
+    "isDst": false
+   },
+   "visible": true,
+   "website": "http://www.torontopearson.com/#",
+   "info": {
+    "terminal": null,
+    "baggage": null,
+    "gate": null
+   }
+  },
+  "destination": {
+   "name": "Hong Kong International Airport",
+   "code": {
+    "iata": "HKG",
+    "icao": "VHHH"
+   },
+   "position": {
+    "latitude": 22.309616,
+    "longitude": 113.916237,
+    "altitude": 28,
+    "country": {
+     "id": 99,
+     "name": "Hong Kong",
+     "code": "HK",
+     "codeLong": "HKG"
+    },
+    "region": {
+     "city": "Hong Kong"
+    }
+   },
+   "timezone": {
+    "name": "Asia/Hong_Kong",
+    "offset": 28800,
+    "offsetHours": "8:00",
+    "abbr": "HKT",
+    "abbrName": "Hong Kong Time",
+    "isDst": false
+   },
+   "visible": true,
+   "website": "http://www.hongkongairport.com/eng/index.html",
+   "info": {
+    "terminal": null,
+    "baggage": null,
+    "gate": null
+   }
+  },
+  "real": null
+ },
+ "flightHistory": {
+  "aircraft": [
+   {
+    "identification": {
+     "id": "43192a9c",
+     "number": {
+      "default": "CX75"
+     }
+    },
+    "airport": {
+     "origin": {
+      "name": "New York John F. Kennedy International Airport",
+      "code": {
+       "iata": "JFK",
+       "icao": "KJFK"
+      },
+      "position": {
+       "latitude": 40.639751,
+       "longitude": -73.7789,
+       "altitude": 14,
+       "country": {
+        "id": 236,
+        "name": "United States",
+        "code": "US",
+        "codeLong": "USA"
+       },
+       "region": {
+        "city": "New York"
+       }
+      },
+      "timezone": {
+       "name": "America/New_York",
+       "offset": -18000,
+       "offsetHours": "-5:00",
+       "abbr": "EST",
+       "abbrName": "Eastern Standard Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.panynj.gov/airports/jfk.html"
+     },
+     "destination": {
+      "name": "Toronto Pearson International Airport",
+      "code": {
+       "iata": "YYZ",
+       "icao": "CYYZ"
+      },
+      "position": {
+       "latitude": 43.680634,
+       "longitude": -79.627007,
+       "altitude": 569,
+       "country": {
+        "id": 40,
+        "name": "Canada",
+        "code": "CA",
+        "codeLong": "CAN"
+       },
+       "region": {
+        "city": "Toronto"
+       }
+      },
+      "timezone": {
+       "name": "America/Toronto",
+       "offset": -18000,
+       "offsetHours": "-5:00",
+       "abbr": "EST",
+       "abbrName": "Eastern Standard Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.torontopearson.com/#"
+     }
+    },
+    "time": {
+     "real": {
+      "departure": 1798005516
+     }
+    }
+   },
+   {
+    "identification": {
+     "id": "4317f92f",
+     "number": {
+      "default": "CX96"
+     }
+    },
+    "airport": {
+     "origin": {
+      "name": "Anchorage Ted Stevens International Airport",
+      "code": {
+       "iata": "ANC",
+       "icao": "PANC"
+      },
+      "position": {
+       "latitude": 61.174358,
+       "longitude": -149.996002,
+       "altitude": 151,
+       "country": {
+        "id": 236,
+        "name": "United States",
+        "code": "US",
+        "codeLong": "USA"
+       },
+       "region": {
+        "city": "Anchorage"
+       }
+      },
+      "timezone": {
+       "name": "America/Anchorage",
+       "offset": -32400,
+       "offsetHours": "-9:00",
+       "abbr": "AKST",
+       "abbrName": "Alaska Standard Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.dot.state.ak.us/anc/"
+     },
+     "destination": {
+      "name": "New York John F. Kennedy International Airport",
+      "code": {
+       "iata": "JFK",
+       "icao": "KJFK"
+      },
+      "position": {
+       "latitude": 40.639751,
+       "longitude": -73.7789,
+       "altitude": 14,
+       "country": {
+        "id": 236,
+        "name": "United States",
+        "code": "US",
+        "codeLong": "USA"
+       },
+       "region": {
+        "city": "New York"
+       }
+      },
+      "timezone": {
+       "name": "America/New_York",
+       "offset": -18000,
+       "offsetHours": "-5:00",
+       "abbr": "EST",
+       "abbrName": "Eastern Standard Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.panynj.gov/airports/jfk.html"
+     }
+    },
+    "time": {
+     "real": {
+      "departure": 1797971737
+     }
+    }
+   },
+   {
+    "identification": {
+     "id": "43163040",
+     "number": {
+      "default": "CX96"
+     }
+    },
+    "airport": {
+     "origin": {
+      "name": "Hong Kong International Airport",
+      "code": {
+       "iata": "HKG",
+       "icao": "VHHH"
+      },
+      "position": {
+       "latitude": 22.309616,
+       "longitude": 113.916237,
+       "altitude": 28,
+       "country": {
+        "id": 99,
+        "name": "Hong Kong",
+        "code": "HK",
+        "codeLong": "HKG"
+       },
+       "region": {
+        "city": "Hong Kong"
+       }
+      },
+      "timezone": {
+       "name": "Asia/Hong_Kong",
+       "offset": 28800,
+       "offsetHours": "8:00",
+       "abbr": "HKT",
+       "abbrName": "Hong Kong Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.hongkongairport.com/eng/index.html"
+     },
+     "destination": {
+      "name": "Anchorage Ted Stevens International Airport",
+      "code": {
+       "iata": "ANC",
+       "icao": "PANC"
+      },
+      "position": {
+       "latitude": 61.174358,
+       "longitude": -149.996002,
+       "altitude": 151,
+       "country": {
+        "id": 236,
+        "name": "United States",
+        "code": "US",
+        "codeLong": "USA"
+       },
+       "region": {
+        "city": "Anchorage"
+       }
+      },
+      "timezone": {
+       "name": "America/Anchorage",
+       "offset": -32400,
+       "offsetHours": "-9:00",
+       "abbr": "AKST",
+       "abbrName": "Alaska Standard Time",
+       "isDst": false
+      },
+      "visible": true,
+      "website": "http://www.dot.state.ak.us/anc/"
+     }
+    },
+    "time": {
+     "real": {
+      "departure": 1797933154
+     }
+    }
+   }
+  ]
+ },
+ "ems": null,
+ "availability": [
+  "AGE",
+  "MSN"
+ ],
+ "time": {
+  "scheduled": {
+   "departure": 1798014900,
+   "arrival": 1798067520
+  },
+  "real": {
+   "departure": 1798019000,
+   "arrival": null
+  },
+  "estimated": {
+   "departure": null,
+   "arrival": 1798072955
+  },
+  "other": {
+   "eta": 1798072955,
+   "updated": 1798019338
+  },
+  "historical": {
+   "flighttime": "54468",
+   "delay": "8774"
+  }
+ },
+ "trail": [
+  {
+   "lat": 31.745956,
+   "lng": 114.575012,
+   "alt": 40100,
+   "spd": 458,
+   "ts": 1798067171,
+   "hd": 185
+  },
+  {
+   "lat": 31.823111,
+   "lng": 114.582413,
+   "alt": 40100,
+   "spd": 458,
+   "ts": 1798067136,
+   "hd": 185
+  },
+  {
+   "lat": 31.893539,
+   "lng": 114.589157,
+   "alt": 40100,
+   "spd": 458,
+   "ts": 1798067101,
+   "hd": 185
+  },
+  {
+   "lat": 31.967291,
+   "lng": 114.596252,
+   "alt": 40100,
+   "spd": 457,
+   "ts": 1798067066,
+   "hd": 185
+  }
+ ],
+ "firstTimestamp": 1798017197
+}
